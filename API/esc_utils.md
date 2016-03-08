@@ -8,13 +8,6 @@ Provides package:
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **escape bash**
 
 > Escapes a string for bash output.

@@ -8,13 +8,6 @@ Provides package:
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **opt_array::preset**
 
 > Option preset: array

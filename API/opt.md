@@ -13,13 +13,6 @@ Create a proc that provides a variety of functions based on second class options
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **opt::destroy**
 
 > If the generated proc is only for temporary use then it can be destroyed.

@@ -8,13 +8,6 @@ Provides package:
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **opt_list::preset**
 
 > Option preset: list

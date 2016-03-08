@@ -15,13 +15,6 @@ Most of the procedures in this namespace are intended for logging purposes.
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **text_utils::a_or_an**
 
 > Just a simple proc that returns a or an depending on whether the next work starts with a vowel or is thought to be an acronym.

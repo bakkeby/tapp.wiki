@@ -46,21 +46,21 @@ Good for you! I would appreciate any feedback or references to interesting proje
 #### Package API:
 
 
-- [csv_utils](API/csv)
-- [exec_utils](API/exec_utils)
-- [notifications](API/notifications)
-- [resume](API/resume)
-- [tapp](API/tapp)
-	- [cfg](API/cfg)
-	- [log](API/log)
-	- [lang](API/lang)
-	- [arg_utils](API/args)
-	- [file_utils](API/file_utils)
-	- [opt](API/opt)
-		- [array preset](API/opt_array)
-		- [list preset](API/opt_list)
-	- [text_utils](API/text_utils)
-- [table_utils](API/table_utils)
+- [csv_utils](csv)
+- [exec_utils](exec_utils)
+- [notifications](notifications)
+- [resume](resume)
+- [tapp](tapp)
+	- [cfg](cfg)
+	- [log](log)
+	- [lang](lang)
+	- [arg_utils](args)
+	- [file_utils](file_utils)
+	- [opt](opt)
+		- [array preset](opt_array)
+		- [list preset](opt_list)
+	- [text_utils](text_utils)
+- [table_utils](table_utils)
 
 
 -----

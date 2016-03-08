@@ -30,13 +30,6 @@ Mac notifications has not yet been implemented, but contributions are most welco
 |  see |                     | http://ss64.com/bash/notify-send.html                                                                                                                                                                                                                                                                                                                |
 |  see |                     | http://www.growlforwindows.com/gfw/help/growlnotify.aspx                                                                                                                                                                                                                                                                                             |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **notifications::notify**
 
 > Send desktop notification message.

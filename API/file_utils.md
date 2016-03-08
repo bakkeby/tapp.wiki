@@ -23,13 +23,6 @@ If dry-run is enabled then no harmful file operations will take place.
 |  cfg | FILE_TIME_MIDNIGHT_ADJUSTMENT |      <0/1>      | If the file was created after midnight, but before 5am, then use previous day instead. Only useful if we are looking for the date only. The primary use case here is for sorting photos where one might want pictures taken after midnight to still be placed in the previous day's folder, like for photos taken on New Year's Eve for example. Defaults to disabled. |
 |  cfg | CHECKSUM_CMD                  |                 | The command to use to get the checksum of a file. Defaults to: md5sum "%file%". The %file% placeholder is substituted with the path to the file when the command is being executed.                                                                                                                                                                                    |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **file_utils::analyse**
 
 > Analyse a file using file lstat and add additional info to the array data.

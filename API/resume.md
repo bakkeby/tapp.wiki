@@ -24,13 +24,6 @@ Warning: The list of remaining files to process will be written to disk for each
 |  cfg | RESUME_TEMP_DIR        | The temporary directory to store the list of remaining files to process                                                                                                                                                                                                                    |
 |  cfg | RESUME_FILE_PROCESSING | Indicates whether to [`resume`](https://bitbucket.org/bakkeby/tapp/wiki/API/resume) processing files after the process has been abrupted, this is generally enabled by passing ‑‑[`resume`](https://bitbucket.org/bakkeby/tapp/wiki/API/resume) or ‑‑continue parameter to the application |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **resume::add_files**
 
 > Add files to the list of files to process.

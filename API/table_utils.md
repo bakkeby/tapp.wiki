@@ -13,13 +13,6 @@ This package deals with common tcl two-dimensional list tables (lists within lis
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **table_utils::add_ascii_table_preset**
 
 > Add application specific ASCII table presets for convenience.

@@ -15,13 +15,6 @@ Most of these are for convenience while others are primarily for debugging purpo
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **tapp_lang::assert**
 
 > Assert functionality for a Tcl application.

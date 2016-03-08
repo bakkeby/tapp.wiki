@@ -15,13 +15,6 @@ The application argument utility. Provides functionality for both proc and appli
 |-----:|:---------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |  cfg | AUTO_LOG_INIT  | Logs are automatically initialised after parsing the default TApp parameters. Defaults to enabled. Disable via config if the application at hand handles additional log configuration. |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **arg_utils::help**
 
 > Prints out the help info to standard out.

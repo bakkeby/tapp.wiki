@@ -17,13 +17,6 @@ This package provides some additional CSV related utilities on top of the tcllib
 
 -----
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **csv_utils::convert_to_ascii_table**
 
 > Create an ASCII table containing the CSV data.

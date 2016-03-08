@@ -15,13 +15,6 @@ This is pretty much fetched directly from http://wiki.tcl.tk/14144.
 |-----:|:-------------------------|
 |  see | http://wiki.tcl.tk/14144 |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **net_utils::urldecode**
 
 > 

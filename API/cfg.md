@@ -20,13 +20,6 @@ A rather specific feature that is worth noting is that it is possible to have a 
 |  cfg | MASKED_CFG               | List of specific configuration items that should not be listed in full when doing cfg print. Defaults to HELP, ARGS and MOREARGS as these tend to contain a lot of data and is not particularly useful for debugging purposes.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |  cfg | CFG_MULTI_LINE_SEPARATOR | Configuration items can span multiple lines if they have a trailing backslash at the end of each line. In most cases it is just fine to join each line adding up to one long string. Typically this will be a list of values to set a given configuration item to. In some special cases, however, the lines in themselves might be of relevance and the application may need to parse each line separately. This is where this configuration item comes in. By default this will be set to a space character meaning that each line is joined by a space. Setting the config to a pipe character or a null value (\u0) for example would allow the application to split the config value based on this character in order to process each line as a list. |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **cfg all**
 
 > Returns all configuration values in key value form like one would expect from an "array get" call.

@@ -27,13 +27,6 @@ This execution package is intended as a wrapper around the internal Tcl exec pro
 |  see | http://www.tcl.tk/man/tcl8.5/TclCmd/exec.htm    |
 |  see | http://www.tcl.tk/man/tcl8.5/TclCmd/library.htm |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **exec_utils::execute**
 
 > Attempts to execute a given command.

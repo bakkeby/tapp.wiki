@@ -55,13 +55,6 @@ The general format of the log output looks something like this where multi-line 
 |  cfg | VERBOSE                   | Enables verbose output which is a special log level that prints to standard out, but only if verbose logging is enabled)                                                                                                                                                                                   |
 |  see |                           | [`text_utils::wrap_text`](https://bitbucket.org/bakkeby/tapp/wiki/API/text_utils#markdown-header-text_utilswrap_text) for information on how the auto wrapping works                                                                                                                                       |
 
-Available procs:
-
-[TOC]
-
------
-
-
 ### **tapp_log::close_log**
 
 > This will close the log file.
