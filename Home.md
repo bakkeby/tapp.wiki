@@ -21,6 +21,7 @@ Available procs:
 
 -----
 
+
 ### **arg_utils::help**
 
 > Prints out the help info to standard out.
@@ -35,6 +36,7 @@ Available procs:
 |-----:|:---------------|:---------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |  cfg | `HELP`         |                 | Contains the help info text. If the %args% placeholder is present then this will be replaced with formatted arguments taken from the ARGS config item.                                                                                                    |
 |  cfg | `ARGS`         |                 | The application arguments that can be passed in, this will override the description for any existing TApp parameters provided the short and long parameter names match. Should be a list on the form: {‑s ‑‑long} {description} {‑l ‑‑list} {description} |
+
 ### **arg_utils::init**
 
 > Initialises the arg_utils by setting up the application parameters.
@@ -46,6 +48,7 @@ Available procs:
 > 
 >        arg_utils::init args
 > 
+
 ### **arg_utils::let**
 
 > Shorthand proc to get a series of parameter values from a list of arguments.
@@ -94,6 +97,7 @@ Available procs:
 | param | `arg_list`       |                 | A list on the form <parameter> <default>, can contain multiple parameters |
 | param | `remaining_args` |                 | Name of the variable to store the remaining args in                       |
 | param | `arg_prefix`     |                 | The parameter prefix, defaults to hyphen (‑)                              |
+
 ### **param format**
 
 > This procedure is responsible for formatting and aligning the passed in arguments for display purposes.
@@ -113,6 +117,7 @@ Available procs:
 |    cfg | `HELP_ARG_PADDING`    |                 | Determines the padding needed when there are only one argument. The formatting utility displays up to two aliases for the same parameter, for example the help can be triggered by passing in either ‑h or ‑‑help. This would be listed as ‑h, ‑‑help in the output. The padding here is for when the ‑h parameter does not exist, in which case we need 4 spaces to align the ‑‑help parameter with other parameters. Defaults to 4. This is a config that one should generally not need to change. |
 |    cfg | `EXIT_ON_ARG_FAILURE` |                 | By default TApp will exit when argument validation fails, i.e. an illegal parameter is passed in or a parameter expecting a file argument receives none. When exiting an error message will be written to standard err. This can be disabled by setting this configuration item to 0. The main risk of disabling this functionality is that it may not be clear to the end user that an argument passed in was not actually applied.                                                                 |
 | return |                       |                 | The arguments formatted as text (string containing newlines)                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+
 ### **param get**
 
 > Procedure to retrieve the value of a given parameter from a list of arguments.
@@ -159,6 +164,7 @@ Available procs:
 |  param | `arguments`    |                 | The list of arguments to search through, defaults to doing upvar to get hold of the proc's "args" variable if not defined.                             |
 |  param | `arg_prefix`   |                 | The parameter prefix, defaults to hyphen (‑)                                                                                                           |
 | return |                |                 | Empty string if the argument value was not found, the value if a single value was found or "1" if the argument was found to exist, but with no values. |
+
 ### **param join**
 
 > Join arguments that are separated by a space.
@@ -178,6 +184,7 @@ Available procs:
 |  param | `arguments`    |                 | The full list of command line parameters                                                                                                                                                       |
 |  param | `args_to_join` |                 | List of parameters that take a value and needs to be joined (with the value) prior to the parameter parsing process taking place. Note that the items in this list can be regular expressions. |
 | return |                |                 | The list of command line parameters with the given parameters joined if they exist. The order of the argument list is preserved.                                                               |
+
 ### **param parse**
 
 > Parse the application arguments and take action based on registered parameters.
@@ -212,6 +219,7 @@ Available procs:
 |  param | `remaining_args_var` |                 | The variable in which to store the remaining arguments (i.e. the ones that does not seem to be registered application parameters) |
 |  param | `arg_prefix`         |                 | The parameter prefix, should always be a hyphen (‑) character                                                                     |
 | return |                      |                 | The remaining application parameters that were not identified (same as stored in the remaining_args_var if provided)              |
+
 ### **param register**
 
 > Register an application parameter.
@@ -249,6 +257,7 @@ Available procs:
 | option | `‑‑more_level`   |                 | Controls what parameters are displayed when the help section is listed. Defaults to 0, meaning the parameter info is displayed when the ‑‑help argument is passed to the application. If ‑‑help and ‑‑more is passed then parameters with a more level of 2 and below are displayed. If ‑‑‑more is passed in the parameters with a more_level of 3 and below are displayed, etc.                                                                                           |
 | option | `‑‑unlisted`     |                 | Never list the parameter in the help info, this is an alias for ‑‑more_level ‑1                                                                                                                                                                                                                                                                                                                                                                                            |
 | option | `‑‑morearg`      |                 | Only list the parameter when ‑‑more is passed in, this is an alias for ‑‑more_level 1                                                                                                                                                                                                                                                                                                                                                                                      |
+
 ### **param separate**
 
 > Split file arguments based on the file type.
@@ -275,6 +284,7 @@ Available procs:
 | param | `app_var`      |                 | The name of the variable to store application arguments as (this will be all non‑file arguments) |
 | param | `files_var`    |                 | The variable name to store the file arguments as                                                 |
 | param | `dirs_var`     |                 | The variable name to store the directory arguments as                                            |
+
 ### **param split**
 
 > Procedure to split parameters based on a given prefix.
@@ -303,6 +313,7 @@ Available procs:
 | option | `‑strip_prefix` |                 | Option to remove the prefix from the params in the returned list |
 | option | `‑‑arg_prefix`  |                 | Specifies the prefix used, defaults to hyphen (‑)                |
 | return |                 |                 | A list on the form {param} {value...} {param} {value...} ...     |
+
 ### **param update**
 
 > This allows for an application to update a registered parameter. A common use case is to alter the description of what a given parameter does.
@@ -321,6 +332,7 @@ Available procs:
 | param | `long_param`   |                 | The long version of the parameter                      |
 | param | `args`         |                 | Additional options to specify what needs to be changed |
 |   see |                |                 | param register for a list of available options         |
+
 ### **param validate**
 
 > Validate an argument value.
